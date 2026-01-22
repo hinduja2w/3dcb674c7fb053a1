@@ -1,0 +1,18 @@
+# Subtitles for Ninja_to_Gokudou_S01E09_1080p_HEVC-[ENG-JAP]-PIKAHD.EU
+
+Language: eng
+Title: PIKAHD.EU
+Format: srt (subrip)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/d99dbfc28ce91841_eng_0.srt
+Filename: d99dbfc28ce91841_eng_0.srt
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: PIKAHD.EU
+Format: srt (subrip)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/59b2720d658a8816_jpn_1.srt
+Filename: 59b2720d658a8816_jpn_1.srt
+
+--------------------------------------------------------------------------------
+
